@@ -1,0 +1,21 @@
+# Next.js build output
+.next/
+out/
+
+# Environment variables — never commit real credentials
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+
+# Drizzle generated output (regenerated via db:generate)
+drizzle/*.sql
+!drizzle/0001_create_share_links.sql
+
+# TypeScript cache
+*.tsbuildinfo
+
+# OS files
+.DS_Store
