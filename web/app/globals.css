@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Print styles — optimized for PDF and browser print */
+@media print {
+  header {
+    position: static !important;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  /* Expand tables to full page width when printing */
+  table {
+    width: 100% !important;
+  }
+
+  /* Avoid page breaks inside table rows */
+  tr {
+    page-break-inside: avoid;
+  }
+
+  /* Recharts SVG prints correctly */
+  svg {
+    display: block;
+  }
+}
